@@ -11,3 +11,7 @@ https://github.com/hasithaishere/mtls-with-nodejs/assets/4580975/253e1a0b-2bf1-4
 **Client Side**
 
 https://github.com/hasithaishere/mtls-with-nodejs/assets/4580975/051fdf1e-a567-476a-81cf-fa8328c2a3e5
+
+### Generated Files
+
+<img width="430" alt="generated-files" src="https://github.com/hasithaishere/mtls-with-nodejs/assets/4580975/37258d0d-40d3-438c-b8ca-0a1e88f21633">
